@@ -1,0 +1,91 @@
+Tipo de Projeto,review_positivo,review_negativo
+Upgrade HW,"- Comprometimento da Lígia em adiantar a entrega dos servidores mesmo com atrasos previstos.
+- 3P Queiroz 
+- Time  de Delivery compreensível para contornar as situações e dos retrabalhos efetuados.
+- PMO engajando em contornar as situações de atrasado de pagamento","- Cotação do cabling junto a Queiroz (sites RJ - SP) 
+- Acúmulo de atividades e retrabalho junto ao cliente por questões de desenho de arquitetura de rede do Cliente, foram trocados os switches core das conexões uplink para outro andar, ocasionando retrabalho de todos os segumentos.
+- Preenchimento de planilhas de controle da Claro que ficaram sob nossa responsabilidade (Fisc-fin, Gmud, MOP e  outros)."
+Network,nan,nan
+Network,nan,nan
+Migration,nan,nan
+MOVE,"ocorreu um problema na system board do servidor principal. Apesar de ser um contrato sem tempo de solução, escalamos durante o move os times de GSR e Supply Chain e conseguimos a peça e a troca em 2h.","Aparentemente um move simples, porém as 16h de PM não foram suficientes, devido a todo o planejamento/reuniões e exigências do cliente para documentação e integração de segurança, além do acompanhamento do PM remotamente fora do horario comercial (domingo durante 9h). O total gasto foi de 28h. Valor total do move = 27.4k BRL (TCV)"
+MOVE,nan,nan
+Upgrade HW,"Recursos, a sinergia e parceria.",Seria de suma importância a inclusão de alguma cláusula limite para entrega do escopo.
+MOVE,"Atividades de MOve realizadas em 2 janelas 27/10 e 08/11 com sucesso, sem apresentar problemas.",nan
+Migration,"Após o Assessment e o a criação do Plano de migração, todas as 21 migrações que aconteceram ocorreram com sucesso sem necessidade de rollback.","Foi estimado 22 migrações AS IS em um período de 6 meses de horas de PM e do Parceiro, devido a limitação de infraestrutura do cliente, criticidade para parada dos ambientes de produção, foi requerida a migração de 1 servidor apenas por janelas totalizando o período de 24 meses para a conclusão do projeto."
+Mainframe,In-depth knowledge of the solution by the  consultant / quick resolution of problems related to our scope,"points not very well defined in the SOW causing different interpretation by the customer / low customer knowledge about the technology being implemented, causing rework and need for support from the  team / time zone difference between Brazil and Spain"
+MOVE,"Planejamento das ondas
+Execução do trabalho 3P com excelência 
+","Cliente, mudou a lista de equipamentos após contratação do seguro,  gerando impacto nos valores."
+MOVE,3P execução com excelência,"Cliente mudou a lista de equipamentos a serem migrados durante o planejamento das ondas.
+Equipamentos de Greenlake mudaram o endereço de destino devido a devolução de contrato."
+Network,"A sinergia entre as equipes funcionou adequadamente, Vendas, Pré-Vendas, consultores","Tivemos um longo atraso dos Switches Aruba de aproxidamente 11 meses (inicialmente previsto para julho de 2022 e entregue em junho de 2023), o que ocasionou retrabalho na fase de segmentação das redes, pois faríamos primeiramente a instalação e posteriormente a segmentação da rede, invertemos e um (re)trabalho foi necessário para que este ajuste fosse refeito, tanto de planejamento, re-planejamento e execução.
+
+"
+Network,nan,nan
+Migration,"- compromentimento do time de consultores com a alta demanda de migrações 
+- Curva de aprendizado das ferramenta VMware HCX
+-  "," - lacunas no escopo do projeto, não especificadas na SOW
+ - falta de acesso ou bloqueio dos logins na ferramenta HCX do cliente
+ - Alta de manda de atividades fora do horario comercial   
+ "
+MOVE,nan,nan
+Upgrade HW,"Excelente trabalho do time técnico de TC´s e CE´s para atualização do ambiente de produção do cliente CLARO/Ericsson durante as janelas, uma vez que existe uma complexidade devido a sensibilidade da aplicação Charging System com o versionamento de firmwares e drivers.","O Baseline do projeto rpevisa 6 meses de atividade para atualziação das caixas, sem considerar que o cliente limitaria a atualização por servidor de aplicação, fazendo com que o Projeto durasse 22 meses em um total de 84 janelas. Eforço maior que o estimado, em Labor Hours gerando um desvio na margem de lucro. "
+Migration,nan,Esquecemos de adicionar alguns componentes na solução (Placa Controladora de Discos que permitisse RAID físico) e tivemos que fazer um no-charge.
+Colocation,LL session scheduled ,LL session scheduled 
+Hyperconvergence,"O escopo estava bem definido para a POC, assim como os recursos devidamente treinados na solução.
+Tivemos uma issue durante a implementação que foi rapidamente solucionada com o ecosistema da  através de chamado.","A montagem dos equipamentos Simplivities foram montados de maneira equivocada em uma das lâminas o que ocasionou a issue acima. 
+Se tratava de um equipamento emprestado pela Agis e montado por eles de maneira prévia, este foi solucionado por chamado faturado, pois não havia suporte ativo."
+Hyperconvergence,"A sinergia entre as equipes, tanto do cliente quanto o time da  que atuou no projeto.",nan
+Migration,"Vmware Migration as customer need
+Update Firmware to integrate the enviromment",Activities dependents between projects  of the same Customer generated a delay to conclude the project. 
+Migration,"Vmware migration 
+Update Firmware to integrate the legacy and new environment
+","Activities dependents of the other Projects(interconnect) generated delay to conclude this project.
+
+"
+Network,After several troubleshooting and customer asked to cancel the project our team conclude the implementation that meeting the customer expectations,"We don[t have  resource with this knowledge, so our project was totally dependent to our partner that sometimes is not available to troubleshooting during the project execution. "
+Upgrade HW,"Queiroz - o senso de urgência e parceria do fornecedor foram essenciais, pois estavam responsáveis por toda ligação elétrica e dados dos equipamentos, o que é a atividade predecessora de praticamente todas as atividades técnicas do projeto.
+TecParts - a TecParts fez a entrega dos materias com eficiência.","Atraso na entrega do HW  Hit por problemas no processamento da ordem impactaram significativamente o início das atividades.
+A liberação de acesso para entrada nos sites do cliente foi muito complexa, a ponto de envolver o jurídico da "
+MOVE,Ambos os parceiros (Technology e E-Tailor) prestaram serviços com qualidade e excelente senso de urgência,"A liberação de acesso para entrada nos sites do cliente foi muito complexa, a ponto de envolver o jurídico da "
+MOVE,"O parceiro Technology e o técnico de campo  Nilton Gonçalves executaram o serviço com muita qualidade e agilidade, foi ótimo!",nan
+Migration,Os parceriso Know How e Technology entregaram os serviços com muita qualidade e agilidade! ,nan
+Migration,Amplo conhecimento do ambiente do cliente pelo parceiro Know How,Demora excessiva para envio da documentação de encerramento do projeto pelo parceiro Know How
+Migration,"A parceria com a AMR seu consultor funcionou adequadamente, todas as necessidades e dificuldades que surgiram durante a entrega foram sanadas em tempo hábil e adquada.",Não tivemos dificuldades fora do normal de um projeto desta natureza.
+Upgrade HW,Tudo funcionou adequadamente neste projeto.,nan
+Hyperconvergence,"Serviços de MIgração V2V pelo Consultor Vecona foram realizados com sucesso sem ocorrências de problemas.
+Assesmment do ambiente implementada e correções aplicadas pelo Consultor Wagner Vecona.","Licenças Microsoft Windows Data Center não foram ofertadas ao cliente impedindo a continuidade do projeto.
+Serviço deveria ser concluído até 08/04 para iniciar o faturamento do GL em 08/05, porém isso só ocorreu em dezembro de 2024.
+Faltaram os trilhos para a instalação dos novos Simplivity
+Faltaram 24 cabos DAC e 2 Gbic de 1Gb UTP
+Cliente questionou se os cabos e gbics fornecidos pela DW (Dynamova) serão suportados pelo contrato
+Ambiente legado apresentou falha e cliente solicitou atendimento
+Cliente informou a insatisfação com o parceiro DW e que para futuras negociações deseja ser atendido por outro parceiro .
+Solução de Baclup Storeonce implementada pelo parceiro  DW apresentou problema tendo que ser corrigida as configuração com a ajuda do Consultor  Wagner Vecona."
+MOVE,Correto entendimento do cliente com o escopo de entrega / CEs  com amplo conhecimento do ambiente do cliente / Alinhamento junto ao time de vendas  e as necessidades do cliente,Não tivemos maiores problemas com este projeto
+Backup,Parceiro AMR com vasto conhecimento tecnico e também do cliente,nan
+Upgrade HW,"Condução da Ligia para entrega do HW e  apoio nos processos para entrega do cliente Tier 1 Meta
+Apoio do SA Flavio Moreira para gerar PO na mudança do endereço da entrega do Hardware e da realização do serviço.
+Apoio do Marcio Macedo para alocação e execução do serviço com eficiência do Parceiro ATIVA com a mudança do endereço de Brasília para Fortaleza.
+Solução vendida atendeu a mudança de escopo sem impactos na margem.",nan
+Upgrade HW,Integração com o cliente / Atuação do time de CEs  / ,Prazo para implementação da solução sem data especifica para conclusão da implementação.
+Migration,"Sem atividades especificas de projeto customizado, atendimento realizado para o escopo de IDS por Marcia Passareli",nan
+Colocation,"A comunicação com o cliente final Prosegur  e também com a 3P contratada Proative sempre foi muito profissional e rápida.
+Os recursos fornecidos atuaram de maneira adequada e satisfatória sempre que solicitado. 
+","A perda de um recurso que estava alocado no cliente acabou postergando o términdo do projeto devido a falta de recurso disponível que pudesse suprir a necessidade em um curto espaço de tempo, aqui vejo uma oportunidade de colocar uma reposição mais eficiente.
+Não houve qualquer prejuízo, tanto do lado da  quanto do cliente final, mas poderíamos ter tido algum problema caso houvesse alguma demanda emergencial e que houve necessidade de atuação pelo lado da /Prosegur"
+Upgrade HW,O comprometimento e conhecimento técnico apresentando pelo  Consultor e pelo CE juntamente com a ajuda da equipe de suporte foram essenciais para o sucesso da atividade.  ,"O Part Number do Virtual Connect informado na SOW estava errado, provocando retrabalho na criação do plano de ação e aumento da janela de atividade. Também ocorreu uma falha do cabo entre o Satelite e o VC que foi substituído."
+Move,Parceiro Technology e CE Rafael Andrade altamente capacitados para a atividade desde o  planejamento até a  execução do serviço com sucesso.,Ocorreu uma solicitação de mudança de escopo inesperada ao invés de um move para um site externo foi para uma area interna
+Network,"Parceiro Queiroz com os serviços de elétrica e cabling
+Parceiro LERA com a identificação do trobleshooting da solução
+Resiliência organizacional","Após saída do Consultor Thiago Alexandre não tinhamos recursos próprios capacitados para continuidade da implementação da asolução.
+Erros de cálculo de tributação causando atraso na entrega do HW inumeras vezes
+Inexistência de Suporte e escalação Aruba
+Falta de componentes na solução enviado posteriormente por NOCharge_Switches5140
+Falta de etiquetas de patrimônio e SFP´s atrasando a aprovação das PPI´s
+Erro no desenho da solução de roteamento dos procolos BGP
+Problema de disponibilidade devido ao fuso horário dos recursos 
+problema de compatibilidade de Firmware da placas MegaRaid com S.O Openshift
+Problema de balanceamento de ECMP dos switches 5945 dleaf resolvido por firmware
+Issue vrouter não redistribui rotas"

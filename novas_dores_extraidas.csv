@@ -1,0 +1,141 @@
+Tipo de Projeto,Termo_Negativo,Frequencia_Total
+colocation,end,3
+colocation,loss,2
+colocation,resource,2
+colocation,need,2
+colocation,side,2
+colocation,session,1
+colocation,schedule,1
+colocation,allocate,1
+colocation,client,1
+colocation,postpone,1
+colocation,project,1
+colocation,lack,1
+colocation,available,1
+colocation,meet,1
+colocation,short,1
+colocation,space,1
+colocation,time,1
+colocation,see,1
+colocation,opportunity,1
+colocation,provide,1
+hyperconvergence,cable,3
+hyperconvergence,dw,3
+hyperconvergence,partner,3
+hyperconvergence,equipment,2
+hyperconvergence,support,2
+hyperconvergence,client,2
+hyperconvergence,service,2
+hyperconvergence,miss,2
+hyperconvergence,gbic,2
+hyperconvergence,customer,2
+hyperconvergence,assembly,1
+hyperconvergence,simplivitie,1
+hyperconvergence,incorrectly,1
+hyperconvergence,mount,1
+hyperconvergence,one,1
+hyperconvergence,blade,1
+hyperconvergence,cause,1
+hyperconvergence,issue,1
+hyperconvergence,loan,1
+hyperconvergence,agis,1
+mainframe,cause,2
+mainframe,customer,2
+mainframe,point,1
+mainframe,well,1
+mainframe,define,1
+mainframe,sow,1
+mainframe,different,1
+mainframe,interpretation,1
+mainframe,low,1
+mainframe,knowledge,1
+mainframe,technology,1
+mainframe,implement,1
+mainframe,rework,1
+mainframe,need,1
+mainframe,support,1
+mainframe,team,1
+mainframe,time,1
+mainframe,zone,1
+mainframe,difference,1
+mainframe,brazil,1
+migration,project,7
+migration,delay,3
+migration,migration,2
+migration,period,2
+migration,month,2
+migration,partner,2
+migration,hour,2
+migration,client,2
+migration,activitie,2
+migration,dependent,2
+migration,generate,2
+migration,conclude,2
+migration,estimate,1
+migration,pm,1
+migration,limitation,1
+migration,infrastructure,1
+migration,criticality,1
+migration,stop,1
+migration,production,1
+migration,environment,1
+move,change,4
+move,move,3
+move,client,3
+move,equipment,3
+move,pm,2
+move,total,2
+move,value,2
+move,list,2
+move,apparently,1
+move,simple,1
+move,enough,1
+move,planningmeeting,1
+move,customer,1
+move,requirement,1
+move,documentation,1
+move,security,1
+move,integration,1
+move,addition,1
+move,monitor,1
+move,remotely,1
+network,issue,4
+network,delay,3
+network,resource,3
+network,solution,3
+network,aruba,2
+network,switch,2
+network,cause,2
+network,rework,2
+network,network,2
+network,segmentation,2
+network,execution,2
+network,project,2
+network,error,2
+network,time,2
+network,lack,2
+network,firmware,2
+network,long,1
+network,approximately,1
+network,month,1
+network,initially,1
+upgrade hw,activity,4
+upgrade hw,client,4
+upgrade hw,rework,3
+upgrade hw,cable,2
+upgrade hw,cause,2
+upgrade hw,limit,2
+upgrade hw,project,2
+upgrade hw,month,2
+upgrade hw,update,2
+upgrade hw,without,2
+upgrade hw,window,2
+upgrade hw,quotation,1
+upgrade hw,queiroz,1
+upgrade hw,site,1
+upgrade hw,rj,1
+upgrade hw,sp,1
+upgrade hw,accumulation,1
+upgrade hw,network,1
+upgrade hw,architecture,1
+upgrade hw,design,1

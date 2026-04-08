@@ -1,0 +1,132 @@
+﻿Tipo de Projeto,review_positivo,review_negativo,review_positivo_en,review_negativo_en,polarity_pos,polarity_neg,polarity,classificacao
+upgrade hw,"- comprometimento da lígia em adiantar a entrega dos servidores mesmo com atrasos previstos.
+- 3p queiroz 
+- time  de delivery compreensível para contornar as situações e dos retrabalhos efetuados.
+- pmo engajando em contornar as situações de atrasado de pagamento","- cotação do cabling junto a queiroz (sites rj - sp) 
+- acúmulo de atividades e retrabalho junto ao cliente por questões de desenho de arquitetura de rede do cliente, foram trocados os switches core das conexões uplink para outro andar, ocasionando retrabalho de todos os segumentos.
+- preenchimento de planilhas de controle da claro que ficaram sob nossa responsabilidade (fisc-fin, gmud, mop e  outros).","- commitment of the law to advance the delivery of servers even with expected delays.
+- 3p queiroz 
+- understandable delivery team to overcome situations and reworks carried out.
+- pmo engaging in overcoming late payment situations","- quotation for cabling in Queiroz (sites RJ - SP) 
+- accumulation of activities and rework with the client due to the client's network architecture design, the core switches of the uplink connections were changed to another floor, causing rework of all segments.
+- completing clear control spreadsheets that were under our responsibility (fisc-fin, gmud, mop and others).",0.0,0.0,0.0,Misto/Neutro
+network,,,,,0.0,0.0,0.0,Misto/Neutro
+network,,,,,0.0,0.0,0.0,Misto/Neutro
+migration,,,,,0.0,0.0,0.0,Misto/Neutro
+move,"ocorreu um problema na system board do servidor principal. apesar de ser um contrato sem tempo de solução, escalamos durante o move os times de gsr e supply chain e conseguimos a peça e a troca em 2h.","aparentemente um move simples, porém as 16h de pm não foram suficientes, devido a todo o planejamento/reuniões e exigências do cliente para documentação e integração de segurança, além do acompanhamento do pm remotamente fora do horario comercial (domingo durante 9h). o total gasto foi de 28h. valor total do move = 27.4k brl (tcv)","A problem occurred on the main server's system board. despite being a contract with no solution time, we scaled the GSR and supply chain teams during the move and managed to get the part and exchange in 2 hours.","apparently a simple move, but 4pm was not enough, due to all the planning/meetings and customer requirements for documentation and security integration, in addition to monitoring the pm remotely outside business hours (Sunday during 9am). the total spent was 28h. total value of the move = 27.4k brl (tcv)",-0.5137524604797363,-0.4828415513038635,-0.9965940117835999,Mais negativo
+move,,,,,0.0,0.0,0.0,Misto/Neutro
+upgrade hw,"recursos, a sinergia e parceria.",seria de suma importância a inclusão de alguma cláusula limite para entrega do escopo.,"resources, synergy and partnership.",It would be extremely important to include some limit clause for delivering the scope.,0.0,0.0,0.0,Misto/Neutro
+move,"atividades de move realizadas em 2 janelas 27/10 e 08/11 com sucesso, sem apresentar problemas.",,"move activities carried out in 2 windows 10/27 and 11/08 successfully, without presenting any problems.",,0.5380056500434875,0.0,0.5380056500434875,Mais positivo
+migration,"após o assessment e o a criação do plano de migração, todas as 21 migrações que aconteceram ocorreram com sucesso sem necessidade de rollback.","foi estimado 22 migrações as is em um período de 6 meses de horas de pm e do parceiro, devido a limitação de infraestrutura do cliente, criticidade para parada dos ambientes de produção, foi requerida a migração de 1 servidor apenas por janelas totalizando o período de 24 meses para a conclusão do projeto.","After the assessment and creation of the migration plan, all 21 migrations that took place occurred successfully without the need for rollback.","22 migrations were estimated in a period of 6 months of pm and partner hours, due to the limitation of the client's infrastructure, criticality for stopping production environments, the migration of 1 server was required only for windows totaling a period of 24 months to complete the project.",0.5566491484642029,0.0,0.5566491484642029,Mais positivo
+mainframe,in-depth knowledge of the solution by the  consultant / quick resolution of problems related to our scope,"points not very well defined in the sow causing different interpretation by the customer / low customer knowledge about the technology being implemented, causing rework and need for support from the  team / time zone difference between brazil and spain",in-depth knowledge of the solution by the consultant / quick resolution of problems related to our scope,"points not very well defined in the sow causing different interpretation by the customer / low customer knowledge about the technology being implemented, causing rework and need for support from the team / time zone difference between brazil and spain",0.0,-0.7005352973937988,-0.7005352973937988,Mais negativo
+move,"planejamento das ondas
+execução do trabalho 3p com excelência 
+","cliente, mudou a lista de equipamentos após contratação do seguro,  gerando impacto nos valores.","wave planning
+execution of 3p work with excellence","client, changed the list of equipment after taking out insurance, causing an impact on values.",0.7881936430931091,-0.6228681206703186,0.16532552242279053,Mais positivo
+move,3p execução com excelência,"cliente mudou a lista de equipamentos a serem migrados durante o planejamento das ondas.
+equipamentos de greenlake mudaram o endereço de destino devido a devolução de contrato.",3p execution with excellence,"client changed the list of equipment to be migrated during wave planning.
+greenlake equipment changed destination address due to contract return.",0.8057156205177307,0.0,0.8057156205177307,Mais positivo
+network,"a sinergia entre as equipes funcionou adequadamente, vendas, pré-vendas, consultores","tivemos um longo atraso dos switches aruba de aproxidamente 11 meses (inicialmente previsto para julho de 2022 e entregue em junho de 2023), o que ocasionou retrabalho na fase de segmentação das redes, pois faríamos primeiramente a instalação e posteriormente a segmentação da rede, invertemos e um (re)trabalho foi necessário para que este ajuste fosse refeito, tanto de planejamento, re-planejamento e execução.
+
+","the synergy between the teams worked properly, sales, pre-sales, consultants","we had a long delay with the Aruba switches of approximately 11 months (initially scheduled for July 2022 and delivered in June 2023), which caused rework in the network segmentation phase, as we would first carry out the installation and then the network segmentation, we reversed and (re)work was necessary for this adjustment to be redone, both in terms of planning, re-planning and execution.",0.4871179759502411,0.0,0.4871179759502411,Mais positivo
+network,,,,,0.0,0.0,0.0,Misto/Neutro
+migration,"- compromentimento do time de consultores com a alta demanda de migrações 
+- curva de aprendizado das ferramenta vmware hcx
+-  "," - lacunas no escopo do projeto, não especificadas na sow
+ - falta de acesso ou bloqueio dos logins na ferramenta hcx do cliente
+ - alta de manda de atividades fora do horario comercial   
+ ","- commitment of the team of consultants to the high demand for migrations 
+- vmware hcx tool learning curve
+-","- gaps in the project scope, not specified in the sow
+ - lack of access or blocking of logins to the client's hcx tool
+ - high demand for activities outside business hours",0.0,-0.7476025223731995,-0.7476025223731995,Mais negativo
+move,,,,,0.0,0.0,0.0,Misto/Neutro
+upgrade hw,"excelente trabalho do time técnico de tc´s e ce´s para atualização do ambiente de produção do cliente claro/ericsson durante as janelas, uma vez que existe uma complexidade devido a sensibilidade da aplicação charging system com o versionamento de firmwares e drivers.","o baseline do projeto rpevisa 6 meses de atividade para atualziação das caixas, sem considerar que o cliente limitaria a atualização por servidor de aplicação, fazendo com que o projeto durasse 22 meses em um total de 84 janelas. eforço maior que o estimado, em labor hours gerando um desvio na margem de lucro. ","Excellent work by the TC's and CE's technical team to update the client's production environment Claro/Ericsson during Windows, as there is complexity due to the sensitivity of the charging system application with the versioning of firmwares and drivers.","The project baseline envisages 6 months of activity to update the boxes, without considering that the client would limit the update per application server, making the project last 22 months in a total of 84 windows. effort greater than estimated, in working hours, generating a deviation in the profit margin.",0.7022045850753784,0.0,0.7022045850753784,Mais positivo
+migration,,esquecemos de adicionar alguns componentes na solução (placa controladora de discos que permitisse raid físico) e tivemos que fazer um no-charge.,,We forgot to add some components to the solution (disk controller card that allowed physical raid) and we had to do a no-charge.,0.0,-0.7457948327064514,-0.7457948327064514,Mais negativo
+colocation,ll session scheduled ,ll session scheduled ,ll session scheduled,ll session scheduled,0.0,0.0,0.0,Misto/Neutro
+hyperconvergence,"o escopo estava bem definido para a poc, assim como os recursos devidamente treinados na solução.
+tivemos uma issue durante a implementação que foi rapidamente solucionada com o ecosistema da  através de chamado.","a montagem dos equipamentos simplivities foram montados de maneira equivocada em uma das lâminas o que ocasionou a issue acima. 
+se tratava de um equipamento emprestado pela agis e montado por eles de maneira prévia, este foi solucionado por chamado faturado, pois não havia suporte ativo.","the scope was well defined for the poc, as were the resources properly trained in the solution.
+We had an issue during implementation that was quickly resolved with the ecosystem through a call.","the assembly of the simplivities equipment was incorrectly mounted on one of the blades, which caused the issue above. 
+it was equipment loaned by agis and assembled by them in advance, this was resolved by invoiced call, as there was no active support.",0.0,-0.4904107451438904,-0.4904107451438904,Mais negativo
+hyperconvergence,"a sinergia entre as equipes, tanto do cliente quanto o time da  que atuou no projeto.",,"the synergy between teams, both the client and the team that worked on the project.",,0.0,0.0,0.0,Misto/Neutro
+migration,"vmware migration as customer need
+update firmware to integrate the enviromment",activities dependents between projects  of the same customer generated a delay to conclude the project. ,"vmware migration as customer need
+update firmware to integrate the environment",activities dependent between projects of the same customer generated a delay to conclude the project.,0.0,0.0,0.0,Misto/Neutro
+migration,"vmware migration 
+update firmware to integrate the legacy and new environment
+","activities dependents of the other projects(interconnect) generated delay to conclude this project.
+
+","vmware migration 
+update firmware to integrate the legacy and new environment",activities dependent on the other projects(interconnect) generated delay to conclude this project.,0.0,0.0,0.0,Misto/Neutro
+network,after several troubleshooting and customer asked to cancel the project our team conclude the implementation that meeting the customer expectations,"we don[t have  resource with this knowledge, so our project was totally dependent to our partner that sometimes is not available to troubleshooting during the project execution. ",after several troubleshooting and customer asked to cancel the project our team concluded the implementation that met the customer expectations,"we don[t have resource with this knowledge, so our project was totally dependent on our partner that sometimes is not available for troubleshooting during the project execution.",0.0,0.0,0.0,Misto/Neutro
+upgrade hw,"queiroz - o senso de urgência e parceria do fornecedor foram essenciais, pois estavam responsáveis por toda ligação elétrica e dados dos equipamentos, o que é a atividade predecessora de praticamente todas as atividades técnicas do projeto.
+tecparts - a tecparts fez a entrega dos materias com eficiência.","atraso na entrega do hw  hit por problemas no processamento da ordem impactaram significativamente o início das atividades.
+a liberação de acesso para entrada nos sites do cliente foi muito complexa, a ponto de envolver o jurídico da ","queiroz - the supplier's sense of urgency and partnership were essential, as they were responsible for all electrical connections and equipment data, which is the predecessor activity of practically all of the project's technical activities.
+tecparts - tecparts delivered the materials efficiently.","delay in delivery of the hw hit due to problems in processing the order significantly impacted the start of activities.
+granting access to the client's websites was very complex, to the point of involving the company's legal team.",0.0,-0.8494558334350586,-0.8494558334350586,Mais negativo
+move,ambos os parceiros (technology e e-tailor) prestaram serviços com qualidade e excelente senso de urgência,"a liberação de acesso para entrada nos sites do cliente foi muito complexa, a ponto de envolver o jurídico da ",both partners (technology and e-tailor) provided quality services and an excellent sense of urgency,"granting access to the client's websites was very complex, to the point of involving the company's legal team.",0.8292803764343262,-0.7319783568382263,0.09730201959609985,Misto/Neutro
+move,"o parceiro technology e o técnico de campo  nilton gonçalves executaram o serviço com muita qualidade e agilidade, foi ótimo!",,"the technology partner and field technician nilton gonçalves performed the service with great quality and agility, it was great!",,0.874224841594696,0.0,0.874224841594696,Mais positivo
+migration,os parceriso know how e technology entregaram os serviços com muita qualidade e agilidade! ,,The know-how and technology partners delivered the services with great quality and agility!,,0.889662504196167,0.0,0.889662504196167,Mais positivo
+migration,amplo conhecimento do ambiente do cliente pelo parceiro know how,demora excessiva para envio da documentação de encerramento do projeto pelo parceiro know how,extensive knowledge of the customer's environment by the know-how partner,excessive delay in sending project closure documentation by the know-how partner,0.0,-0.7965379357337952,-0.7965379357337952,Mais negativo
+migration,"a parceria com a amr seu consultor funcionou adequadamente, todas as necessidades e dificuldades que surgiram durante a entrega foram sanadas em tempo hábil e adquada.",não tivemos dificuldades fora do normal de um projeto desta natureza.,"The partnership with amr your consultant worked properly, all needs and difficulties that arose during delivery were resolved in a timely and appropriate manner.",We did not experience any unusual difficulties for a project of this nature.,0.6712912917137146,-0.6129422187805176,0.05834907293319702,Misto/Neutro
+upgrade hw,tudo funcionou adequadamente neste projeto.,,everything worked properly in this project.,,0.7850977778434753,0.0,0.7850977778434753,Mais positivo
+hyperconvergence,"serviços de migração v2v pelo consultor vecona foram realizados com sucesso sem ocorrências de problemas.
+assesmment do ambiente implementada e correções aplicadas pelo consultor wagner vecona.","licenças microsoft windows data center não foram ofertadas ao cliente impedindo a continuidade do projeto.
+serviço deveria ser concluído até 08/04 para iniciar o faturamento do gl em 08/05, porém isso só ocorreu em dezembro de 2024.
+faltaram os trilhos para a instalação dos novos simplivity
+faltaram 24 cabos dac e 2 gbic de 1gb utp
+cliente questionou se os cabos e gbics fornecidos pela dw (dynamova) serão suportados pelo contrato
+ambiente legado apresentou falha e cliente solicitou atendimento
+cliente informou a insatisfação com o parceiro dw e que para futuras negociações deseja ser atendido por outro parceiro .
+solução de baclup storeonce implementada pelo parceiro  dw apresentou problema tendo que ser corrigida as configuração com a ajuda do consultor  wagner vecona.","v2v migration services by vecona consultant were carried out successfully without any problems occurring.
+Environment assessment implemented and corrections applied by Wagner Vecona consultant.","Microsoft Windows Data Center licenses were not offered to the client, preventing the project from continuing.
+service should be completed by 04/08 to start GL billing on 05/08, but this only occurred in December 2024.
+the rails for installing the new simplivity were missing
+24 dac cables and 2 gbic 1gb utp cables were missing
+customer asked if the cables and gbics supplied by dw (dynamova) will be supported by the contract
+legacy environment failed and customer requested service
+client reported dissatisfaction with the dw partner and that for future negotiations he wishes to be served by another partner.
+storeonce baclup solution implemented by partner dw presented a problem and the configuration had to be corrected with the help of consultant wagner vecona.",0.0,-0.7824223041534424,-0.7824223041534424,Mais negativo
+move,correto entendimento do cliente com o escopo de entrega / ces  com amplo conhecimento do ambiente do cliente / alinhamento junto ao time de vendas  e as necessidades do cliente,não tivemos maiores problemas com este projeto,correct understanding of the customer with the scope of delivery / ces with extensive knowledge of the customer's environment / alignment with the sales team and the customer's needs,We had no major problems with this project.,0.0,0.48987868428230286,0.48987868428230286,Mais positivo
+backup,parceiro amr com vasto conhecimento tecnico e também do cliente,,amr partner with vast technical and customer knowledge,,0.5537633895874023,0.0,0.5537633895874023,Mais positivo
+upgrade hw,"condução da ligia para entrega do hw e  apoio nos processos para entrega do cliente tier 1 meta
+apoio do sa flavio moreira para gerar po na mudança do endereço da entrega do hardware e da realização do serviço.
+apoio do marcio macedo para alocação e execução do serviço com eficiência do parceiro ativa com a mudança do endereço de brasília para fortaleza.
+solução vendida atendeu a mudança de escopo sem impactos na margem.",,"conducting the league to deliver the hw and supporting the processes for delivering the tier 1 target client
+support from sa flavio moreira to generate po in changing the hardware delivery address and carrying out the service.
+support from Marcio Macedo for the allocation and execution of the service with efficiency from the active partner with the change of address from Brasília to Fortaleza.
+solution sold met the change in scope without impact on margin.",,0.0,0.0,0.0,Misto/Neutro
+upgrade hw,integração com o cliente / atuação do time de ces  / ,prazo para implementação da solução sem data especifica para conclusão da implementação.,integration with the customer / performance of the ces team /,deadline for implementing the solution without a specific date for completing the implementation.,0.0,0.0,0.0,Misto/Neutro
+migration,"sem atividades especificas de projeto customizado, atendimento realizado para o escopo de ids por marcia passareli",,"without specific customized project activities, service carried out for the scope of ids by marcia passeeli",,0.0,0.0,0.0,Misto/Neutro
+colocation,"a comunicação com o cliente final prosegur  e também com a 3p contratada proative sempre foi muito profissional e rápida.
+os recursos fornecidos atuaram de maneira adequada e satisfatória sempre que solicitado. 
+","a perda de um recurso que estava alocado no cliente acabou postergando o términdo do projeto devido a falta de recurso disponível que pudesse suprir a necessidade em um curto espaço de tempo, aqui vejo uma oportunidade de colocar uma reposição mais eficiente.
+não houve qualquer prejuízo, tanto do lado da  quanto do cliente final, mas poderíamos ter tido algum problema caso houvesse alguma demanda emergencial e que houve necessidade de atuação pelo lado da /prosegur","Communication with the Prosegur end customer and also with the 3p Proactive contractor was always very professional and fast.
+the resources provided acted appropriately and satisfactorily whenever requested.","The loss of a resource that was allocated to the client ended up postponing the end of the project due to the lack of available resources that could meet the need in a short space of time. Here I see an opportunity to provide a more efficient replacement.
+There was no loss, either on the side or the end customer, but we could have had a problem if there had been any emergency demand and there had been a need for action on the side of /prosecution.",0.7523422241210938,-0.7195970416069031,0.032745182514190674,Misto/Neutro
+upgrade hw,o comprometimento e conhecimento técnico apresentando pelo  consultor e pelo ce juntamente com a ajuda da equipe de suporte foram essenciais para o sucesso da atividade.  ,"o part number do virtual connect informado na sow estava errado, provocando retrabalho na criação do plano de ação e aumento da janela de atividade. também ocorreu uma falha do cabo entre o satelite e o vc que foi substituído.",The commitment and technical knowledge presented by the consultant and the CE together with the help of the support team were essential to the success of the activity.,"The virtual connect part number entered in the sow was wrong, causing rework in the creation of the action plan and increasing the activity window. There was also a cable failure between the satellite and the VC that was replaced.",0.7366837859153748,-0.8147897124290466,-0.07810592651367188,Misto/Neutro
+move,parceiro technology e ce rafael andrade altamente capacitados para a atividade desde o  planejamento até a  execução do serviço com sucesso.,ocorreu uma solicitação de mudança de escopo inesperada ao invés de um move para um site externo foi para uma area interna,partner technology and ce rafael andrade highly qualified for the activity from planning to successful execution of the service.,an unexpected scope change request occurred instead of a move to an external site it went to an internal area,0.6842823624610901,0.0,0.6842823624610901,Mais positivo
+network,"parceiro queiroz com os serviços de elétrica e cabling
+parceiro lera com a identificação do trobleshooting da solução
+resiliência organizacional","após saída do consultor thiago alexandre não tinhamos recursos próprios capacitados para continuidade da implementação da asolução.
+erros de cálculo de tributação causando atraso na entrega do hw inumeras vezes
+inexistência de suporte e escalação aruba
+falta de componentes na solução enviado posteriormente por nocharge_switches5140
+falta de etiquetas de patrimônio e sfp´s atrasando a aprovação das ppi´s
+erro no desenho da solução de roteamento dos procolos bgp
+problema de disponibilidade devido ao fuso horário dos recursos 
+problema de compatibilidade de firmware da placas megaraid com s.o openshift
+problema de balanceamento de ecmp dos switches 5945 dleaf resolvido por firmware
+issue vrouter não redistribui rotas","queiroz partner with electrical and cabling services
+partner read with identification of the troubleshooting of the solution
+organizational resilience","After the departure of consultant Thiago Alexander, we did not have our own resources capable of continuing to implement the solution.
+tax calculation errors causing delays in delivery of the hw numerous times
+lack of support and escalation Aruba
+missing components in the solution sent later by nocharge_switches5140
+lack of asset tags and sfp's delaying approval of ppi's
+error in the design of the bgp protocol routing solution
+availability issue due to resource time zone 
+Megaraid firmware compatibility issue with openshift OS
+5945 dleaf switches ecmp balancing issue resolved by firmware
+issue vrouter does not redistribute routes",0.0,-0.8502824902534485,-0.8502824902534485,Mais negativo

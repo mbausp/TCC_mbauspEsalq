@@ -1,0 +1,123 @@
+Tipo de Projeto,Termo_Negativo,Frequencia_Total
+colocation,session,1
+colocation,schedule,1
+hyperconvergence,cable,3
+hyperconvergence,dw,3
+hyperconvergence,partner,3
+hyperconvergence,equipment,2
+hyperconvergence,support,2
+hyperconvergence,client,2
+hyperconvergence,service,2
+hyperconvergence,miss,2
+hyperconvergence,gbic,2
+hyperconvergence,customer,2
+hyperconvergence,assembly,1
+hyperconvergence,simplivitie,1
+hyperconvergence,incorrectly,1
+hyperconvergence,mount,1
+hyperconvergence,one,1
+hyperconvergence,blade,1
+hyperconvergence,cause,1
+hyperconvergence,issue,1
+hyperconvergence,loan,1
+hyperconvergence,agis,1
+mainframe,cause,2
+mainframe,customer,2
+mainframe,point,1
+mainframe,well,1
+mainframe,define,1
+mainframe,sow,1
+mainframe,different,1
+mainframe,interpretation,1
+mainframe,low,1
+mainframe,knowledge,1
+mainframe,technology,1
+mainframe,implement,1
+mainframe,rework,1
+mainframe,need,1
+mainframe,support,1
+mainframe,team,1
+mainframe,time,1
+mainframe,zone,1
+mainframe,difference,1
+mainframe,brazil,1
+migration,project,7
+migration,delay,3
+migration,migration,2
+migration,period,2
+migration,month,2
+migration,partner,2
+migration,hour,2
+migration,client,2
+migration,activitie,2
+migration,dependent,2
+migration,generate,2
+migration,conclude,2
+migration,estimate,1
+migration,pm,1
+migration,limitation,1
+migration,infrastructure,1
+migration,criticality,1
+migration,stop,1
+migration,production,1
+migration,environment,1
+move,client,3
+move,change,3
+move,equipment,3
+move,move,2
+move,pm,2
+move,total,2
+move,value,2
+move,list,2
+move,apparently,1
+move,simple,1
+move,enough,1
+move,planningmeeting,1
+move,customer,1
+move,requirement,1
+move,documentation,1
+move,security,1
+move,integration,1
+move,addition,1
+move,monitor,1
+move,remotely,1
+network,rework,2
+network,network,2
+network,segmentation,2
+network,execution,2
+network,project,2
+network,long,1
+network,delay,1
+network,aruba,1
+network,switch,1
+network,approximately,1
+network,month,1
+network,initially,1
+network,schedule,1
+network,july,1
+network,deliver,1
+network,june,1
+network,cause,1
+network,phase,1
+network,first,1
+network,carry,1
+upgrade hw,client,4
+upgrade hw,activity,3
+upgrade hw,rework,2
+upgrade hw,limit,2
+upgrade hw,project,2
+upgrade hw,month,2
+upgrade hw,update,2
+upgrade hw,quotation,1
+upgrade hw,cable,1
+upgrade hw,queiroz,1
+upgrade hw,site,1
+upgrade hw,rj,1
+upgrade hw,sp,1
+upgrade hw,accumulation,1
+upgrade hw,network,1
+upgrade hw,architecture,1
+upgrade hw,design,1
+upgrade hw,core,1
+upgrade hw,switch,1
+upgrade hw,uplink,1
